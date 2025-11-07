@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block title %}Reseñas | Tienda de Ropa{% endblock %}
+
+{% block content %}
+<section class="reseñas">
+    <h2>Reseñas de Clientes ⭐</h2>
+    <p>Queremos saber tu opinión. ¡Comparte tu experiencia con nosotros!</p>
+
+    <div class="reseña-card">
+        <p><strong>María López</strong> — ★★★★★</p>
+        <p>“Me encantó la calidad de las prendas. Entrega rápida y atención excelente.”</p>
+    </div>
+
+    <div class="reseña-card">
+        <p><strong>Carlos Pérez</strong> — ★★★★☆</p>
+        <p>“Buena relación calidad-precio. Volveré a comprar.”</p>
+    </div>
+
+    <form class="form-reseña">
+        <h3>Deja tu reseña</h3>
+        <input type="text" placeholder="Tu nombre" required>
+        <input type="number" min="1" max="5" placeholder="Calificación (1-5)" required>
+        <textarea placeholder="Escribe tu comentario..." required></textarea>
+        <button type="submit" class="btn-comprar">Enviar Reseña</button>
+    </form>
+</section>
+{% endblock %}

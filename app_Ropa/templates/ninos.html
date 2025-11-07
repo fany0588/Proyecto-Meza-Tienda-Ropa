@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block title %}Moda Niños | Tienda de Ropa{% endblock %}
+{% load static %}
+{% block content %}
+<section class="categoria">
+    <h2>Moda Niños</h2>
+    <p class="intro">Comodidad, energía y estilo para los más activos.</p>
+
+    <div class="productos-grid">
+        <div class="card">
+            <img src="{% static 'img/nino1.png' %}" alt="Sudadera deportiva">
+            <h4>Sudadera deportiva</h4>
+            <p>Edad: 10 años · Color: Verde · Temporada: Otoño</p>
+            <p class="precio">$310.00 MXN</p>
+            <button class="btn-comprar">🛒 Agregar al carrito</button>
+        </div>
+        <div class="card">
+            <img src="{% static 'img/nino2.png' %}" alt="Pantalón casual">
+            <h4>Pantalón casual</h4>
+            <p>Edad: 8 años · Color: Gris · Temporada: Todo el año</p>
+            <p class="precio">$280.00 MXN</p>
+            <button class="btn-comprar">🛒 Agregar al carrito</button>
+        </div>
+        <div class="card">
+            <img src="{% static 'img/nino3.png' %}" alt="Conjunto deportivo">
+            <h4>Conjunto deportivo</h4>
+            <p>Edad: 7 años · Color: Azul marino · Temporada: Verano</p>
+            <p class="precio">$360.00 MXN</p>
+            <button class="btn-comprar">🛒 Agregar al carrito</button>
+        </div>
+    </div>
+</section>
+{% endblock %}

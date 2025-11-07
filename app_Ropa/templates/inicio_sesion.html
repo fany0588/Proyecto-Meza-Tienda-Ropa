@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block title %}Iniciar Sesión | Tienda de Ropa{% endblock %}
+{% load static %}
+
+{% block content %}
+<section class="form-section">
+    <div class="form-container">
+        <h2>Iniciar Sesión</h2>
+        <link rel="stylesheet" href="{% static 'css/estilos.css' %}">
+        <form method="POST">
+            {% csrf_token %}
+            <label>Correo electrónico</label>
+            <input type="email" name="email" placeholder="ejemplo@correo.com" required>
+
+            <label>Contraseña</label>
+            <input type="password" name="contraseña" placeholder="********" required>
+
+            <button type="submit" class="btn-comprar">Ingresar</button>
+        </form>
+
+        <p>¿No tienes cuenta?
+            <a href="{% url 'registro' %}" class="link">Regístrate aquí</a>
+        </p>
+    </div>
+</section>
+{% endblock %}

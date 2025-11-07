@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block title %}Favoritos | Tienda de Ropa{% endblock %}
+
+{% block content %}
+<section class="favoritos">
+    <h2>Tus Favoritos ❤️</h2>
+    <p>Guarda aquí las prendas que más te gustan.</p>
+
+    <div class="productos-grid">
+        <div class="card">
+            <img src="{% static 'img/mujer3.png' %}" alt="Vestido floral">
+            <h4>Vestido floral</h4>
+            <p>$620.00 MXN</p>
+            <button class="btn-comprar">🛒 Agregar al carrito</button>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block title %}Moda Hombre | Tienda de Ropa{% endblock %}
+{% load static %}
+{% block content %}
+<section class="categoria">
+    <h2>Moda Hombre</h2>
+    <p class="intro">Estilo, comodidad y calidad para todos los días.</p>
+
+    <div class="productos-grid">
+        <div class="card">
+            <img src="{% static 'img/hombre1.png' %}" alt="Camisa formal">
+            <h4>Camisa formal</h4>
+            <p>Talla L · Color: Azul Marino · Temporada: Todo el año</p>
+            <p class="precio">$420.00 MXN</p>
+            <button class="btn-comprar">🛒 Agregar al carrito</button>
+        </div>
+        <div class="card">
+            <img src="{% static 'img/hombre2.png' %}" alt="Playera básica">
+            <h4>Playera básica</h4>
+            <p>Talla M · Color: Blanca · Temporada: Verano</p>
+            <p class="precio">$280.00 MXN</p>
+            <button class="btn-comprar">🛒 Agregar al carrito</button>
+        </div>
+        <div class="card">
+            <img src="{% static 'img/hombre3.png' %}" alt="Chamarra de mezclilla">
+            <h4>Chamarra de mezclilla</h4>
+            <p>Talla L · Color: Azul claro · Temporada: Invierno</p>
+            <p class="precio">$680.00 MXN</p>
+            <button class="btn-comprar">🛒 Agregar al carrito</button>
+        </div>
+    </div>
+</section>
+{% endblock %}

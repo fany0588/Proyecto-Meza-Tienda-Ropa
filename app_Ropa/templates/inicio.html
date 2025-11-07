@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+{% block title %}Inicio | Tienda de Ropa{% endblock %}
+{% load static %}
+{% block content %}
+<section class="inicio">
+    <div class="promo-container">
+        <div class="promo-text">
+            <h2>Descubre la nueva colección<br> Otoño / Invierno</h2>
+            <p>Moda elegante, cómoda y sostenible. ¡Explora nuestras categorías!</p>
+            <link rel="stylesheet" href="{% static 'css/estilos.css' %}">
+            <a href="#" class="btn-explorar">Explorar</a>
+        </div>
+        <div class="promo-image">
+            <img src="{% static 'img/ropa_portada.png' %}" alt="Moda Otoño Invierno">
+        </div>
+    </div>
+
+    <div class="destacados">
+        <h3>Productos Destacados</h3>
+        <div class="productos-grid">
+            <div class="card">
+                <img src="{% static 'img/mujer1.png' %}" alt="Moda Mujer">
+                <h4>Moda Mujer</h4>
+                <p>Estilo y elegancia para cada ocasión.</p>
+            </div>
+            <div class="card">
+                <img src="{% static 'img/hombre1.png' %}" alt="Moda Hombre">
+                <h4>Moda Hombre</h4>
+                <p>Confort y tendencia en cada prenda.</p>
+            </div>
+            <div class="card">
+                <img src="{% static 'img/ninas1.png' %}" alt="Moda Niñas">
+                <h4>Moda Niñas</h4>
+                <p>Colores, energía y diversión.</p>
+            </div>
+            <div class="card">
+                <img src="{% static 'img/ninos1.png' %}" alt="Moda Niños">
+                <h4>Moda Niños</h4>
+                <p>Comodidad para acompañar su día.</p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

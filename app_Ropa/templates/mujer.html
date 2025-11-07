@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block title %}Moda Mujer | Tienda de Ropa{% endblock %}
+{% load static %}
+{% block content %}
+<section class="categoria">
+    <h2>Moda Mujer</h2>
+    <p class="intro">Descubre prendas elegantes y modernas diseñadas para cada ocasión.</p>
+
+    <div class="productos-grid">
+        <div class="card">
+            <img src="{% static 'img/mujer1.png' %}" alt="Blusa de seda">
+            <h4>Blusa de seda</h4>
+            <p>Talla M · Color: Blanco · Temporada: Verano</p>
+            <p class="precio">$350.00 MXN</p>
+            <button class="btn-comprar">🛒 Agregar al carrito</button>
+        </div>
+        <div class="card">
+            <img src="{% static 'img/mujer2.png' %}" alt="Pantalón casual">
+            <h4>Pantalón casual</h4>
+            <p>Talla M · Color: Negro · Temporada: Otoño</p>
+            <p class="precio">$499.00 MXN</p>
+            <button class="btn-comprar">🛒 Agregar al carrito</button>
+        </div>
+        <div class="card">
+            <img src="{% static 'img/mujer3.png' %}" alt="Vestido floral">
+            <h4>Vestido floral</h4>
+            <p>Talla S · Color: Rosa · Temporada: Primavera</p>
+            <p class="precio">$620.00 MXN</p>
+            <button class="btn-comprar">🛒 Agregar al carrito</button>
+        </div>
+    </div>
+</section>
+{% endblock %}

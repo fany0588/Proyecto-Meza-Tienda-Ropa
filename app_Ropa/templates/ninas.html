@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block title %}Moda Niñas | Tienda de Ropa{% endblock %}
+{% load static %}
+{% block content %}
+<section class="categoria">
+    <h2>Moda Niñas</h2>
+    <p class="intro">Ropa divertida, colorida y cómoda para las pequeñas de casa.</p>
+
+    <div class="productos-grid">
+        <div class="card">
+            <img src="{% static 'img/nina1.png' %}" alt="Vestido rosa">
+            <h4>Vestido rosa</h4>
+            <p>Edad: 6 años · Color: Rosa pastel · Temporada: Primavera</p>
+            <p class="precio">$340.00 MXN</p>
+            <button class="btn-comprar">🛒 Agregar al carrito</button>
+        </div>
+        <div class="card">
+            <img src="{% static 'img/nina2.png' %}" alt="Conjunto de verano">
+            <h4>Conjunto de verano</h4>
+            <p>Edad: 8 años · Color: Amarillo · Temporada: Verano</p>
+            <p class="precio">$290.00 MXN</p>
+            <button class="btn-comprar">🛒 Agregar al carrito</button>
+        </div>
+        <div class="card">
+            <img src="{% static 'img/nina3.png' %}" alt="Suéter estampado">
+            <h4>Suéter estampado</h4>
+            <p>Edad: 10 años · Color: Blanco con flores · Temporada: Invierno</p>
+            <p class="precio">$370.00 MXN</p>
+            <button class="btn-comprar">🛒 Agregar al carrito</button>
+        </div>
+    </div>
+</section>
+{% endblock %}
